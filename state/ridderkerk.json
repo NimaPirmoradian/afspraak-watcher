@@ -1,9 +1,9 @@
 {
   "active": true,
   "deadline_override": "2026-06-09",
-  "last_seen_date": "2026-12-09",
+  "last_seen_date": "2026-12-15",
   "last_notified_date": "2026-06-01",
-  "last_check_utc": "2026-12-08T20:35:21Z",
+  "last_check_utc": "2026-12-09T18:47:47Z",
   "consecutive_failures": 0,
   "first_notification_sent": true,
   "force_check_pending": false
